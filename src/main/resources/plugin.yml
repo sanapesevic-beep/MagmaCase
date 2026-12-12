@@ -1,13 +1,16 @@
 name: MagmaCases
-version: 1.0.0
+version: 2.0.0
 main: ua.magmaworld.cases.MagmaCases
 api-version: '1.21'
 softdepend: [LuckPerms, PlayerPoints]
 commands:
   mcase:
     description: Управление кейсами MagmaWorld
-    usage: /mcase <setblock|give|reload>
+    usage: /mcase <setblock|give|take|anim|reload>
     permission: magmacases.admin
+  cases:
+    description: Открыть меню кейсов
+    aliases: [case, donatecase, dc]
 permissions:
   magmacases.admin:
     default: op
